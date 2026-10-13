@@ -6,10 +6,6 @@
 
 Mutual prompt-guided collaborative learning for baseline estimation and acceleration/deceleration segmentation in fetal heart rate signals.
 
-Zhensen Chen · Wenbin Luo · Jiawei Chen · Yaosheng Lu · Jiawei Su
-
-[Paper](docs/assets/CoWaveFHR-Net-paper.pdf) · [Model code](CoWaveFHR-Net.py) · [Project page source](docs/index.html)
-
 </div>
 
 ## Method
